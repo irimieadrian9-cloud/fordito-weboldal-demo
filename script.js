@@ -7,6 +7,41 @@
 
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* ---------- 0. Demo banner (EN / ZH, dismissible) ---------- */
+  var banner = document.getElementById('demoBanner');
+  var bannerClose = document.getElementById('demoBannerClose');
+
+  function syncBanner() {
+    if (!banner || banner.hidden) {
+      document.documentElement.style.removeProperty('--banner-h');
+      document.body.classList.remove('has-banner');
+      return;
+    }
+    document.documentElement.style.setProperty('--banner-h', banner.offsetHeight + 'px');
+    document.body.classList.add('has-banner');
+  }
+
+  if (banner) {
+    var bannerSeen = false;
+    try { bannerSeen = sessionStorage.getItem('demoBannerClosed') === '1'; } catch (e) {}
+
+    if (bannerSeen) {
+      banner.hidden = true;
+    } else {
+      syncBanner();
+      window.addEventListener('resize', syncBanner);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncBanner);
+    }
+
+    if (bannerClose) {
+      bannerClose.addEventListener('click', function () {
+        banner.hidden = true;
+        syncBanner();
+        try { sessionStorage.setItem('demoBannerClosed', '1'); } catch (e) {}
+      });
+    }
+  }
+
   /* ---------- 1. Scroll reveal (IntersectionObserver) ---------- */
   var revealEls = document.querySelectorAll('.reveal');
 
@@ -176,7 +211,7 @@
         return;
       }
 
-      note.textContent = 'Köszönjük! Ez egy demó űrlap — az üzenet nincs elküldve. Élesítés: adrian@example.com';
+      note.textContent = 'Köszönjük! Ez egy demó űrlap — az üzenet nincs elküldve. Élesben: irimieadrian9@gmail.com';
       note.classList.add('is-success');
       form.reset();
     });

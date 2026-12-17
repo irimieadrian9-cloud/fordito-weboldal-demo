@@ -23,11 +23,16 @@ akkor töltődik be, ha van kapcsolat, a rendszer betűtípusokra esik vissza).
 2. **Szolgáltatások** — 4 kártya: kézikönyv, termékleírás & címke,
    weboldal & webshop, GPSR-dokumentáció (inline SVG ikonok).
 3. **Miért én** — 4 érv + „Ellenőrzőlista" panel + idézet.
-4. **Csomagok** — Alap 278 €, Standard 418 € (kiemelt), Prémium 557 €;
-   alatta megjegyzés az egyedi, 800 €-tól induló ajánlatokról.
+4. **Csomagok** — Alap 2.000 ¥ (~278 €), Standard 3.000 ¥ (~418 €, kiemelt),
+   Prémium 4.000 ¥ (~557 €); alatta megjegyzés az egyedi, 5.750 ¥-tól
+   (kb. 800 €) induló ajánlatokról. Az árak jüanban vannak, az euró
+   csak tájékoztató (1 ¥ ≈ 0,1392 €, EKB 2026-12-17).
 5. **Kapcsolat** — név / e-mail / üzenet űrlap (vizuális, nem küld semmit)
-   + `adrian@example.com` mailto hivatkozás.
+   + `irimieadrian9@gmail.com` mailto hivatkozás, székhely: Németország / EU.
 6. **Lábléc** — név, copyright, 谢谢.
+
+A tetején **demó-sáv** (angol + kínai szöveggel, bezárható) jelzi a
+látogatónak, hogy bemutatót lát.
 
 ## Futtatás helyben
 
@@ -64,10 +69,14 @@ Saját domainhez: Settings → Pages → **Custom domain** (pl.
 
 ## Testreszabás
 
-- **E-mail cseréje:** keresd az `index.html`-ben az `adrian@example.com`
-  szöveget (3 helyen: mailto hivatkozás, lábléc, űrlap-visszajelzés a
-  `script.js`-ben) — és a `script.js` `note.textContent` sorát.
-- **Árak:** a `#csomagok` szekció három `price__amount` blokkja.
+- **E-mail cseréje:** keresd az `index.html`-ben az `irimieadrian9@gmail.com`
+  szöveget (mailto hivatkozás, lábléc, űrlap `action`, űrlap-megjegyzés) —
+  és a `script.js` `note.textContent` sorát.
+- **Árak:** a `#csomagok` szekció három `price__amount` blokkja (jüan) és a
+  hozzájuk tartozó `price__eur` sor (euró, 1 ¥ ≈ 0,1392 €).
+- **Demó-sáv:** `#demoBanner` blokk a `index.html` tetején; stílusa a
+  `style.css` `.demobanner` szabályai, logikája a `script.js` 0. lépése
+  (bezárás `sessionStorage`-ba íródik).
 - **Színek:** a `style.css` elején lévő `:root` változók
   (`--navy`, `--gold`, `--red`).
 - **Betűtípusok:** Google Fonts link a `index.html` `<head>`-jében;
