@@ -35,21 +35,29 @@
       <span class="brand__mark" aria-hidden="true">中</span>
       <span class="brand__text">
         Adrian Irimie
-        <small>Kínai → Magyar fordítás</small>
+        <small data-hu="Kínai → Magyar fordítás" data-en="Chinese → Hungarian translation" data-zh="中文 → 匈牙利语">Kínai → Magyar fordítás</small>
       </span>
     </a>
 
-    <nav class="nav__links" id="navLinks" aria-label="Főmenü">
-      <a href="#szolgaltatasok">Szolgáltatások</a>
-      <a href="#miert-en">Miért én</a>
-      <a href="#csomagok">Csomagok</a>
-      <a href="#kapcsolat">Kapcsolat</a>
-      <a class="btn btn--primary btn--sm nav__cta" href="#kapcsolat">Ajánlatkérés</a>
-    </nav>
+    <div class="nav__right">
+      <nav class="nav__links" id="navLinks" aria-label="Főmenü">
+        <a href="#szolgaltatasok" data-hu="Szolgáltatások" data-en="Services" data-zh="服务">Szolgáltatások</a>
+        <a href="#miert-en" data-hu="Miért én" data-en="Why me" data-zh="为何选择我">Miért én</a>
+        <a href="#csomagok" data-hu="Csomagok" data-en="Packages" data-zh="服务方案">Csomagok</a>
+        <a href="#kapcsolat" data-hu="Kapcsolat" data-en="Contact" data-zh="联系我们">Kapcsolat</a>
+        <a class="btn btn--primary btn--sm nav__cta" href="#kapcsolat" data-hu="Ajánlatkérés" data-en="Get a quote" data-zh="获取报价">Ajánlatkérés</a>
+      </nav>
 
-    <button class="nav__toggle" id="navToggle" aria-label="Menü megnyitása" aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span><span></span>
-    </button>
+      <div class="langsw" id="langSwitch" role="group" aria-label="Nyelv választása / Choose language">
+        <button type="button" class="langsw__btn is-active" data-lang="hu" aria-pressed="true" lang="hu"><span class="langsw__flag" aria-hidden="true">🇭🇺</span>HU</button>
+        <button type="button" class="langsw__btn" data-lang="en" aria-pressed="false" lang="en"><span class="langsw__flag" aria-hidden="true">🇬🇧</span>EN</button>
+        <button type="button" class="langsw__btn" data-lang="zh" aria-pressed="false" lang="zh-Hans"><span class="langsw__flag" aria-hidden="true">🇨🇳</span>中文</button>
+      </div>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Menü megnyitása" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
@@ -73,40 +81,39 @@
     <div class="hero__content">
       <p class="badge reveal">
         <span class="badge__dot"></span>
-        GPSR-szakértő · EU 2023/988
+        <span data-hu="GPSR-szakértő · EU 2023/988" data-en="GPSR expert · EU 2023/988" data-zh="GPSR 专家 · EU 2023/988">GPSR-szakértő · EU 2023/988</span>
       </p>
 
       <h1 class="hero__title reveal" style="--d:.08s">
-        Kínai termék.<br>
-        <span class="grad">Magyar piac.</span>
+        <span data-hu="Kínai termék." data-en="Chinese product." data-zh="中国产品。">Kínai termék.</span><br>
+        <span class="grad" data-hu="Magyar piac." data-en="Hungarian market." data-zh="匈牙利市场。">Magyar piac.</span>
       </h1>
 
-      <p class="hero__lead reveal" style="--d:.16s">
-        Kínai gyártók termékeinek magyar nyelvű fordítása — a kézikönyvtől a címkén
+      <p class="hero__lead reveal" style="--d:.16s" data-hu="Kínai gyártók termékeinek magyar nyelvű fordítása — a kézikönyvtől a címkén át a webshopig. Minden szöveg a GPSR (EU 2023/988) követelményeire felkészítve, anyanyelvi magyar pontossággal." data-en="Hungarian translation for Chinese manufacturers — from the manual to the label to the webshop. Every text prepared for the GPSR (EU 2023/988) requirements, with native-Hungarian accuracy." data-zh="为中国制造商提供匈牙利语翻译——从说明书、标签到网店文案。所有文本均按 GPSR（EU 2023/988）要求把关，达到母语级匈牙利语水准。">Kínai gyártók termékeinek magyar nyelvű fordítása — a kézikönyvtől a címkén
         át a webshopig. Minden szöveg a GPSR (EU 2023/988) követelményeire
         felkészítve, anyanyelvi magyar pontossággal.
       </p>
 
       <div class="hero__cta reveal" style="--d:.24s">
         <a class="btn btn--primary btn--lg" href="#kapcsolat">
-          Ingyenes árajánlat
+          <span data-hu="Ingyenes árajánlat" data-en="Free quote" data-zh="免费报价">Ingyenes árajánlat</span>
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <a class="btn btn--ghost btn--lg" href="#csomagok">Csomagok megtekintése</a>
+        <a class="btn btn--ghost btn--lg" href="#csomagok" data-hu="Csomagok megtekintése" data-en="View packages" data-zh="查看方案">Csomagok megtekintése</a>
       </div>
 
       <dl class="hero__stats reveal" style="--d:.32s">
         <div>
           <dt>500+</dt>
-          <dd>lefordított oldal</dd>
+          <dd data-hu="lefordított oldal" data-en="pages translated" data-zh="已翻译页数">lefordított oldal</dd>
         </div>
         <div>
-          <dt>48 óra</dt>
-          <dd>átlagos válaszidő</dd>
+          <dt data-hu="48 óra" data-en="48 hours" data-zh="48 小时">48 óra</dt>
+          <dd data-hu="átlagos válaszidő" data-en="average response" data-zh="平均回复时间">átlagos válaszidő</dd>
         </div>
         <div>
           <dt>100%</dt>
-          <dd>anyanyelvi magyar</dd>
+          <dd data-hu="anyanyelvi magyar" data-en="native Hungarian" data-zh="匈牙利语母语">anyanyelvi magyar</dd>
         </div>
       </dl>
     </div>
@@ -128,8 +135,8 @@
           <p class="line line--dst"><span class="tag tag--hu">HU</span> <mark>Figyelmeztetés:</mark> tartsa távol a gyermekektől!</p>
         </div>
         <div class="panel__foot">
-          <span class="pill pill--ok">GPSR ellenőrizve</span>
-          <span class="pill">2/3 tétel</span>
+          <span class="pill pill--ok" data-hu="GPSR ellenőrizve" data-en="GPSR checked" data-zh="已通过 GPSR 核查">GPSR ellenőrizve</span>
+          <span class="pill" data-hu="2/3 tétel" data-en="2/3 items" data-zh="2/3 项">2/3 tétel</span>
         </div>
       </div>
     </aside>
@@ -144,17 +151,17 @@
 <div class="marquee" aria-hidden="true">
   <div class="marquee__track">
     <span>GPSR · 2023/988</span><i>中</i>
-    <span>Termékbiztonság</span><i>质</i>
-    <span>Kézikönyvek</span><i>书</i>
-    <span>Címkék &amp; figyelmeztetések</span><i>安</i>
-    <span>Webshop-tartalmak</span><i>网</i>
-    <span>Megfelelőségi nyilatkozat</span><i>证</i>
+    <span data-hu="Termékbiztonság" data-en="Product safety" data-zh="产品安全">Termékbiztonság</span><i>质</i>
+    <span data-hu="Kézikönyvek" data-en="Manuals" data-zh="产品说明书">Kézikönyvek</span><i>书</i>
+    <span data-hu="Címkék &amp; figyelmeztetések" data-en="Labels &amp; warnings" data-zh="标签与警示">Címkék &amp; figyelmeztetések</span><i>安</i>
+    <span data-hu="Webshop-tartalmak" data-en="Webshop copy" data-zh="网店文案">Webshop-tartalmak</span><i>网</i>
+    <span data-hu="Megfelelőségi nyilatkozat" data-en="Declaration of conformity" data-zh="合格声明">Megfelelőségi nyilatkozat</span><i>证</i>
     <span>GPSR · 2023/988</span><i>中</i>
-    <span>Termékbiztonság</span><i>质</i>
-    <span>Kézikönyvek</span><i>书</i>
-    <span>Címkék &amp; figyelmeztetések</span><i>安</i>
-    <span>Webshop-tartalmak</span><i>网</i>
-    <span>Megfelelőségi nyilatkozat</span><i>证</i>
+    <span data-hu="Termékbiztonság" data-en="Product safety" data-zh="产品安全">Termékbiztonság</span><i>质</i>
+    <span data-hu="Kézikönyvek" data-en="Manuals" data-zh="产品说明书">Kézikönyvek</span><i>书</i>
+    <span data-hu="Címkék &amp; figyelmeztetések" data-en="Labels &amp; warnings" data-zh="标签与警示">Címkék &amp; figyelmeztetések</span><i>安</i>
+    <span data-hu="Webshop-tartalmak" data-en="Webshop copy" data-zh="网店文案">Webshop-tartalmak</span><i>网</i>
+    <span data-hu="Megfelelőségi nyilatkozat" data-en="Declaration of conformity" data-zh="合格声明">Megfelelőségi nyilatkozat</span><i>证</i>
   </div>
 </div>
 
@@ -162,10 +169,12 @@
 <section class="section" id="szolgaltatasok">
   <div class="container">
     <header class="section__head reveal">
-      <p class="eyebrow"><span class="eyebrow__cn" lang="zh-Hans">服务</span> Szolgáltatások</p>
-      <h2>Amit a kínai gyártóból<br>magyar vásárlóhoz fordítok</h2>
-      <p class="section__lead">
-        Négy terület, ahol a fordítás minősége közvetlenül a termék
+      <p class="eyebrow"><span class="eyebrow__cn" lang="zh-Hans">服务</span><span data-hu="Szolgáltatások" data-en="Services" data-zh="服务">Szolgáltatások</span></p>
+      <h2>
+        <span data-hu="Amit a kínai gyártóból" data-en="What I translate from the Chinese" data-zh="从中国制造商">Amit a kínai gyártóból</span><br>
+        <span data-hu="magyar vásárlóhoz fordítok" data-en="manufacturer to the Hungarian buyer" data-zh="到匈牙利买家的每一句话">magyar vásárlóhoz fordítok</span>
+      </h2>
+      <p class="section__lead" data-hu="Négy terület, ahol a fordítás minősége közvetlenül a termék eladhatóságát és a jogi megfelelőségét befolyásolja." data-en="Four areas where translation quality directly affects how well a product sells and whether it stays legally compliant." data-zh="四大服务领域——翻译质量直接关系到产品的销量与合规性。">Négy terület, ahol a fordítás minősége közvetlenül a termék
         eladhatóságát és a jogi megfelelőségét befolyásolja.
       </p>
     </header>
@@ -175,36 +184,36 @@
         <span class="card__icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7M9 11h7"/></svg>
         </span>
-        <h3>Kézikönyv-fordítás</h3>
-        <p>Használati, szerelési és karbantartási útmutatók. A műszaki terminológia végig következetes, a lépések sorrendje érthető.</p>
-        <span class="card__meta">Használati útmutató · Szerelés · Karbantartás</span>
+        <h3 data-hu="Kézikönyv-fordítás" data-en="Manual translation" data-zh="产品说明书翻译">Kézikönyv-fordítás</h3>
+        <p data-hu="Használati, szerelési és karbantartási útmutatók. A műszaki terminológia végig következetes, a lépések sorrendje érthető." data-en="User, assembly and maintenance instructions. Technical terminology stays consistent throughout and the steps are easy to follow." data-zh="使用、安装与维护说明。全程技术术语统一，步骤顺序清晰易懂。">Használati, szerelési és karbantartási útmutatók. A műszaki terminológia végig következetes, a lépések sorrendje érthető.</p>
+        <span class="card__meta" data-hu="Használati útmutató · Szerelés · Karbantartás" data-en="User guide · Assembly · Maintenance" data-zh="使用说明 · 安装 · 维护">Használati útmutató · Szerelés · Karbantartás</span>
       </article>
 
       <article class="card reveal" style="--d:.12s">
         <span class="card__icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 12 22l-9-9V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.4"/></svg>
         </span>
-        <h3>Termékleírás &amp; címke</h3>
-        <p>Csomagolásszövegek, címkék, biztonsági figyelmeztetések — ahol minden szó jogi súlyt hordoz, és nincs helye félreértésnek.</p>
-        <span class="card__meta">Címke · Csomagolás · Figyelmeztetés</span>
+        <h3 data-hu="Termékleírás &amp; címke" data-en="Product copy &amp; label" data-zh="产品文案与标签">Termékleírás &amp; címke</h3>
+        <p data-hu="Csomagolásszövegek, címkék, biztonsági figyelmeztetések — ahol minden szó jogi súlyt hordoz, és nincs helye félreértésnek." data-en="Packaging texts, labels and safety warnings — where every word carries legal weight and there is no room for misunderstanding." data-zh="包装文案、标签与安全警示——每个词都具有法律分量，不容任何歧义。">Csomagolásszövegek, címkék, biztonsági figyelmeztetések — ahol minden szó jogi súlyt hordoz, és nincs helye félreértésnek.</p>
+        <span class="card__meta" data-hu="Címke · Csomagolás · Figyelmeztetés" data-en="Label · Packaging · Warning" data-zh="标签 · 包装 · 警示">Címke · Csomagolás · Figyelmeztetés</span>
       </article>
 
       <article class="card reveal" style="--d:.19s">
         <span class="card__icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-1.6 9.5a2 2 0 0 1-2 1.7H6.6a2 2 0 0 1-2-1.7L3 5z"/><path d="M3 5 2.2 2.5H.5"/><circle cx="8" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></svg>
         </span>
-        <h3>Weboldal &amp; webshop</h3>
-        <p>Termékoldalak, kategóriaszövegek, meta leírások — SEO-barát, természetes magyar, a magyar vásárló nyelvén.</p>
-        <span class="card__meta">Termékoldal · Kategória · SEO</span>
+        <h3 data-hu="Weboldal &amp; webshop" data-en="Website &amp; webshop" data-zh="网站与网店">Weboldal &amp; webshop</h3>
+        <p data-hu="Termékoldalak, kategóriaszövegek, meta leírások — SEO-barát, természetes magyar, a magyar vásárló nyelvén." data-en="Product pages, category texts and meta descriptions — SEO-friendly, natural Hungarian, in the language of the Hungarian shopper." data-zh="产品页、分类文案与 meta 描述——SEO 友好、地道的匈牙利语，用当地消费者的语言说话。">Termékoldalak, kategóriaszövegek, meta leírások — SEO-barát, természetes magyar, a magyar vásárló nyelvén.</p>
+        <span class="card__meta" data-hu="Termékoldal · Kategória · SEO" data-en="Product page · Category · SEO" data-zh="产品页 · 分类 · SEO">Termékoldal · Kategória · SEO</span>
       </article>
 
       <article class="card card--accent reveal" style="--d:.26s">
         <span class="card__icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5.5v6c0 5 3.4 9.2 8 10.5 4.6-1.3 8-5.5 8-10.5v-6L12 2z"/><path d="m8.8 12 2.3 2.3 4.4-4.6"/></svg>
         </span>
-        <h3>GPSR-dokumentáció</h3>
-        <p>Megfelelőségi nyilatkozatok, kötelező figyelmeztetések és használati utasítás követelmények az EU 2023/988 szerint.</p>
-        <span class="card__meta">EU 2023/988 · Megfelelőség</span>
+        <h3 data-hu="GPSR-dokumentáció" data-en="GPSR documentation" data-zh="GPSR 合规文档">GPSR-dokumentáció</h3>
+        <p data-hu="Megfelelőségi nyilatkozatok, kötelező figyelmeztetések és használati utasítás követelmények az EU 2023/988 szerint." data-en="Declarations of conformity, mandatory warnings and user-instruction requirements in line with EU 2023/988." data-zh="依据 EU 2023/988 的合格声明、强制性警示语及使用说明要求。">Megfelelőségi nyilatkozatok, kötelező figyelmeztetések és használati utasítás követelmények az EU 2023/988 szerint.</p>
+        <span class="card__meta" data-hu="EU 2023/988 · Megfelelőség" data-en="EU 2023/988 · Compliance" data-zh="EU 2023/988 · 合规">EU 2023/988 · Megfelelőség</span>
       </article>
     </div>
   </div>
@@ -215,10 +224,12 @@
   <div class="container split">
     <div class="split__text">
       <header class="section__head section__head--left reveal">
-        <p class="eyebrow"><span class="eyebrow__cn" lang="zh-Hans">优势</span> Miért én</p>
-        <h2>Nem csak lefordítom.<br>Ellenőrzöm is.</h2>
-        <p class="section__lead">
-          A kínai gyártó és a magyar vásárló közötti félreértés nem nyelvi
+        <p class="eyebrow"><span class="eyebrow__cn" lang="zh-Hans">优势</span><span data-hu="Miért én" data-en="Why me" data-zh="为何选择我">Miért én</span></p>
+        <h2>
+          <span data-hu="Nem csak lefordítom." data-en="I don't just translate it." data-zh="不只是翻译，">Nem csak lefordítom.</span><br>
+          <span data-hu="Ellenőrzöm is." data-en="I check it too." data-zh="更是逐项核对。">Ellenőrzöm is.</span>
+        </h2>
+        <p class="section__lead" data-hu="A kínai gyártó és a magyar vásárló közötti félreértés nem nyelvi kérdés — hanem visszaküldött termék, panasz, vagy hiányos megfelelőség. Ezért dolgozom ellenőrzőlistával." data-en="A misunderstanding between the Chinese manufacturer and the Hungarian buyer is not just a language issue — it means returned products, complaints or incomplete compliance. That is why I work with a checklist." data-zh="中国制造商与匈牙利买家之间的误解，不只是语言问题——它意味着退货、投诉或合规缺失。因此，我坚持按清单逐项核对。">A kínai gyártó és a magyar vásárló közötti félreértés nem nyelvi
           kérdés — hanem visszaküldött termék, panasz, vagy hiányos
           megfelelőség. Ezért dolgozom ellenőrzőlistával.
         </p>
@@ -228,29 +239,29 @@
         <li class="point reveal" style="--d:.05s">
           <span class="point__num">01</span>
           <div>
-            <h3>GPSR-szakértő</h3>
-            <p>Az EU 2023/988 rendeletet nem csak ismerem — a fordításba beépítem. A kötelező figyelmeztetések a helyükön lesznek.</p>
+            <h3 data-hu="GPSR-szakértő" data-en="GPSR expert" data-zh="GPSR 合规专家">GPSR-szakértő</h3>
+            <p data-hu="Az EU 2023/988 rendeletet nem csak ismerem — a fordításba beépítem. A kötelező figyelmeztetések a helyükön lesznek." data-en="I don't just know EU 2023/988 — I build it into the translation. The mandatory warnings will be exactly where they belong." data-zh="我不仅熟悉 EU 2023/988 法规，更把它融入译文——强制警示语都会出现在正确的位置。">Az EU 2023/988 rendeletet nem csak ismerem — a fordításba beépítem. A kötelező figyelmeztetések a helyükön lesznek.</p>
           </div>
         </li>
         <li class="point reveal" style="--d:.12s">
           <span class="point__num">02</span>
           <div>
-            <h3>Anyanyelvi magyar</h3>
-            <p>Magyar olvasónak írt, természetes szöveg — nem szó szerinti, gépi szagú fordítás. Olyan, mintha magyar írta volna.</p>
+            <h3 data-hu="Anyanyelvi magyar" data-en="Native Hungarian" data-zh="匈牙利语母语">Anyanyelvi magyar</h3>
+            <p data-hu="Magyar olvasónak írt, természetes szöveg — nem szó szerinti, gépi szagú fordítás. Olyan, mintha magyar írta volna." data-en="Natural text written for a Hungarian reader — not a literal, machine-sounding translation. It reads as if a Hungarian wrote it." data-zh="为匈牙利读者撰写的自然文本——不是逐字直译，没有机器味。读起来就像匈牙利人自己写的。">Magyar olvasónak írt, természetes szöveg — nem szó szerinti, gépi szagú fordítás. Olyan, mintha magyar írta volna.</p>
           </div>
         </li>
         <li class="point reveal" style="--d:.19s">
           <span class="point__num">03</span>
           <div>
-            <h3>Pontos számok, biztonság</h3>
-            <p>Méretek, terhelések, feszültségek, veszélyjelzések: minden érték külön ellenőrizve. Egy vessző sem csúszik arrébb.</p>
+            <h3 data-hu="Pontos számok, biztonság" data-en="Accurate numbers, real safety" data-zh="数据精准，安全可靠">Pontos számok, biztonság</h3>
+            <p data-hu="Méretek, terhelések, feszültségek, veszélyjelzések: minden érték külön ellenőrizve. Egy vessző sem csúszik arrébb." data-en="Dimensions, loads, voltages, hazard symbols: every value checked individually. Not a single comma out of place." data-zh="尺寸、负载、电压、危险标识：每一项数值都单独核对，一个小数点都不会错。">Méretek, terhelések, feszültségek, veszélyjelzések: minden érték külön ellenőrizve. Egy vessző sem csúszik arrébb.</p>
           </div>
         </li>
         <li class="point reveal" style="--d:.26s">
           <span class="point__num">04</span>
           <div>
-            <h3>Gyors, kiszámítható átadás</h3>
-            <p>Egyeztetett határidő, részletes átadás. Kérdésre 48 órán belül válaszolok — felesleges várakozás nélkül.</p>
+            <h3 data-hu="Gyors, kiszámítható átadás" data-en="Fast, predictable delivery" data-zh="交付快速，进度可控">Gyors, kiszámítható átadás</h3>
+            <p data-hu="Egyeztetett határidő, részletes átadás. Kérdésre 48 órán belül válaszolok — felesleges várakozás nélkül." data-en="An agreed deadline and a detailed handover. I answer questions within 48 hours — no pointless waiting." data-zh="交期事先确认，交付内容详细完整。问题 48 小时内回复——无需漫长等待。">Egyeztetett határidő, részletes átadás. Kérdésre 48 órán belül válaszolok — felesleges várakozás nélkül.</p>
           </div>
         </li>
       </ul>
@@ -259,25 +270,25 @@
     <aside class="split__aside reveal" style="--d:.15s">
       <div class="checklist">
         <div class="checklist__head">
-          <span class="checklist__title">Ellenőrzőlista</span>
+          <span class="checklist__title" data-hu="Ellenőrzőlista" data-en="Checklist" data-zh="检查清单">Ellenőrzőlista</span>
           <span class="checklist__cn" lang="zh-Hans">检查清单</span>
         </div>
         <ul>
-          <li><span class="tick" aria-hidden="true">✓</span> Kötelező figyelmeztetések jelenléte</li>
-          <li><span class="tick" aria-hidden="true">✓</span> Helyes mértékegységek és értékek</li>
-          <li><span class="tick" aria-hidden="true">✓</span> Következetes terminológia (glosszárium)</li>
-          <li><span class="tick" aria-hidden="true">✓</span> Szám- és adatellenőrzés</li>
-          <li><span class="tick" aria-hidden="true">✓</span> Magyar helyesírás és írásjelezés</li>
-          <li><span class="tick tick--pending" aria-hidden="true">…</span> Ügyfél-visszajelzés beépítése</li>
+          <li><span class="tick" aria-hidden="true">✓</span> <span data-hu="Kötelező figyelmeztetések jelenléte" data-en="Mandatory warnings present" data-zh="强制警示语齐全">Kötelező figyelmeztetések jelenléte</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span> <span data-hu="Helyes mértékegységek és értékek" data-en="Correct units and values" data-zh="单位与数值正确">Helyes mértékegységek és értékek</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span> <span data-hu="Következetes terminológia (glosszárium)" data-en="Consistent terminology (glossary)" data-zh="术语统一（术语表）">Következetes terminológia (glosszárium)</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span> <span data-hu="Szám- és adatellenőrzés" data-en="Number and data check" data-zh="数字与数据核对">Szám- és adatellenőrzés</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span> <span data-hu="Magyar helyesírás és írásjelezés" data-en="Hungarian spelling and punctuation" data-zh="匈牙利语拼写与标点">Magyar helyesírás és írásjelezés</span></li>
+          <li><span class="tick tick--pending" aria-hidden="true">…</span> <span data-hu="Ügyfél-visszajelzés beépítése" data-en="Client feedback incorporated" data-zh="已纳入客户反馈">Ügyfél-visszajelzés beépítése</span></li>
         </ul>
         <div class="checklist__foot">
-          <span class="pill pill--ok">5/6 kész</span>
-          <span class="pill">Átadás előtt</span>
+          <span class="pill pill--ok" data-hu="5/6 kész" data-en="5/6 done" data-zh="5/6 完成">5/6 kész</span>
+          <span class="pill" data-hu="Átadás előtt" data-en="Before delivery" data-zh="交付前">Átadás előtt</span>
         </div>
       </div>
 
       <blockquote class="quote">
-        <p>„A címke nem díszítés. Az a mondat, amit a vásárló elolvas, mielőtt megveszi — és az, amit keres, ha baj van.”</p>
+        <p data-hu="„A címke nem díszítés. Az a mondat, amit a vásárló elolvas, mielőtt megveszi — és az, amit keres, ha baj van.”" data-en="&quot;A label is not decoration. It is the sentence the customer reads before buying — and the one they look for when something goes wrong.&quot;" data-zh="“标签不是装饰。它是买家下单前读到的那句话——也是出了问题时他们会去寻找的那句话。”">„A címke nem díszítés. Az a mondat, amit a vásárló elolvas, mielőtt megveszi — és az, amit keres, ha baj van.”</p>
         <footer>— Adrian Irimie</footer>
       </blockquote>
     </aside>
@@ -288,10 +299,12 @@
 <section class="section" id="csomagok">
   <div class="container">
     <header class="section__head reveal">
-      <p class="eyebrow"><span class="eyebrow__cn" lang="zh-Hans">方案</span> Csomagok</p>
-      <h2>Átlátható árak,<br>meglepetések nélkül</h2>
-      <p class="section__lead">
-        Fix csomagárak a leggyakoribb projektekre. Nagyobb kézikönyvhöz vagy
+      <p class="eyebrow"><span class="eyebrow__cn" lang="zh-Hans">方案</span><span data-hu="Csomagok" data-en="Packages" data-zh="服务方案">Csomagok</span></p>
+      <h2>
+        <span data-hu="Átlátható árak," data-en="Transparent pricing," data-zh="价格透明，">Átlátható árak,</span><br>
+        <span data-hu="meglepetések nélkül" data-en="no surprises" data-zh="绝无隐藏费用">meglepetések nélkül</span>
+      </h2>
+      <p class="section__lead" data-hu="Fix csomagárak a leggyakoribb projektekre. Nagyobb kézikönyvhöz vagy teljes termékcsaládhoz egyedi ajánlatot adok — 5.750 ¥-tól (kb. 800 €)." data-en="Fixed package prices for the most common projects. For a larger manual or a full product family I give a custom quote — from ¥5,750 (approx. €800)." data-zh="常见项目采用固定套餐价格。大型说明书或完整产品线可提供定制报价——5.750 ¥ 起（约 800 €）。">Fix csomagárak a leggyakoribb projektekre. Nagyobb kézikönyvhöz vagy
         teljes termékcsaládhoz egyedi ajánlatot adok — 5.750 ¥-tól (kb. 800 €).
       </p>
     </header>
@@ -299,61 +312,60 @@
     <div class="grid grid--3 pricing">
       <article class="price reveal" style="--d:.05s">
         <header>
-          <h3>Alap</h3>
-          <p class="price__for">Egy termék, rövid szöveg</p>
+          <h3 data-hu="Alap" data-en="Basic" data-zh="基础版">Alap</h3>
+          <p class="price__for" data-hu="Egy termék, rövid szöveg" data-en="One product, short text" data-zh="单个产品，简短文案">Egy termék, rövid szöveg</p>
         </header>
         <p class="price__amount"><span class="price__cur">¥</span>2.000</p>
         <p class="price__eur">≈ 278 €</p>
-        <p class="price__unit">egyszeri díj · akár 1000 szó</p>
+        <p class="price__unit" data-hu="egyszeri díj · akár 1000 szó" data-en="one-time fee · up to 1000 words" data-zh="一次性费用 · 最多 1000 词">egyszeri díj · akár 1000 szó</p>
         <ul class="price__list">
-          <li>1 termékoldal vagy címkeszöveg</li>
-          <li>Kötelező GPSR-figyelmeztetések</li>
-          <li>1 kör revízió</li>
-          <li>48 órás átadás</li>
+          <li data-hu="1 termékoldal vagy címkeszöveg" data-en="1 product page or label text" data-zh="1 个产品页或标签文案">1 termékoldal vagy címkeszöveg</li>
+          <li data-hu="Kötelező GPSR-figyelmeztetések" data-en="Mandatory GPSR warnings" data-zh="GPSR 强制警示语">Kötelező GPSR-figyelmeztetések</li>
+          <li data-hu="1 kör revízió" data-en="1 revision round" data-zh="1 轮修改">1 kör revízió</li>
+          <li data-hu="48 órás átadás" data-en="48-hour delivery" data-zh="48 小时交付">48 órás átadás</li>
         </ul>
-        <a class="btn btn--ghost btn--block" href="#kapcsolat">Ajánlatot kérek</a>
+        <a class="btn btn--ghost btn--block" href="#kapcsolat" data-hu="Ajánlatot kérek" data-en="Request a quote" data-zh="索取报价">Ajánlatot kérek</a>
       </article>
 
       <article class="price price--featured reveal" style="--d:.12s">
-        <span class="price__badge">Legnépszerűbb</span>
+        <span class="price__badge" data-hu="Legnépszerűbb" data-en="Most popular" data-zh="最受欢迎">Legnépszerűbb</span>
         <header>
-          <h3>Standard</h3>
-          <p class="price__for">Kézikönyv-fejezet vagy több termék</p>
+          <h3 data-hu="Standard" data-en="Standard" data-zh="标准版">Standard</h3>
+          <p class="price__for" data-hu="Kézikönyv-fejezet vagy több termék" data-en="Manual chapter or several products" data-zh="说明书章节或多个产品">Kézikönyv-fejezet vagy több termék</p>
         </header>
         <p class="price__amount"><span class="price__cur">¥</span>3.000</p>
         <p class="price__eur">≈ 418 €</p>
-        <p class="price__unit">egyszeri díj · akár 3000 szó</p>
+        <p class="price__unit" data-hu="egyszeri díj · akár 3000 szó" data-en="one-time fee · up to 3000 words" data-zh="一次性费用 · 最多 3000 词">egyszeri díj · akár 3000 szó</p>
         <ul class="price__list">
-          <li>Kézikönyv-fejezet vagy 3 termékoldal</li>
-          <li>GPSR-megfelelőség teljes ellenőrzése</li>
-          <li>Saját glosszárium a projekthez</li>
-          <li>2 kör revízió</li>
-          <li>5 munkanapos átadás</li>
+          <li data-hu="Kézikönyv-fejezet vagy 3 termékoldal" data-en="Manual chapter or 3 product pages" data-zh="1 个说明书章节或 3 个产品页">Kézikönyv-fejezet vagy 3 termékoldal</li>
+          <li data-hu="GPSR-megfelelőség teljes ellenőrzése" data-en="Full GPSR compliance check" data-zh="GPSR 合规全面核查">GPSR-megfelelőség teljes ellenőrzése</li>
+          <li data-hu="Saját glosszárium a projekthez" data-en="A glossary built for your project" data-zh="为项目建立专属术语表">Saját glosszárium a projekthez</li>
+          <li data-hu="2 kör revízió" data-en="2 revision rounds" data-zh="2 轮修改">2 kör revízió</li>
+          <li data-hu="5 munkanapos átadás" data-en="5 working-day delivery" data-zh="5 个工作日交付">5 munkanapos átadás</li>
         </ul>
-        <a class="btn btn--primary btn--block" href="#kapcsolat">Ajánlatot kérek</a>
+        <a class="btn btn--primary btn--block" href="#kapcsolat" data-hu="Ajánlatot kérek" data-en="Request a quote" data-zh="索取报价">Ajánlatot kérek</a>
       </article>
 
       <article class="price reveal" style="--d:.19s">
         <header>
-          <h3>Prémium</h3>
-          <p class="price__for">Teljes termékcsalád, komplett csomag</p>
+          <h3 data-hu="Prémium" data-en="Premium" data-zh="尊享版">Prémium</h3>
+          <p class="price__for" data-hu="Teljes termékcsalád, komplett csomag" data-en="Full product family, complete package" data-zh="完整产品线，全套方案">Teljes termékcsalád, komplett csomag</p>
         </header>
         <p class="price__amount"><span class="price__cur">¥</span>4.000</p>
         <p class="price__eur">≈ 557 €</p>
-        <p class="price__unit">egyszeri díj · akár 5000 szó</p>
+        <p class="price__unit" data-hu="egyszeri díj · akár 5000 szó" data-en="one-time fee · up to 5000 words" data-zh="一次性费用 · 最多 5000 词">egyszeri díj · akár 5000 szó</p>
         <ul class="price__list">
-          <li>Kézikönyv + címkék + webshop-szöveg</li>
-          <li>Teljes GPSR-dokumentáció-ellenőrzés</li>
-          <li>Glosszárium és fordítási memória</li>
-          <li>Korlátlan revízió 30 napon belül</li>
-          <li>Elsőbbségi átadás</li>
+          <li data-hu="Kézikönyv + címkék + webshop-szöveg" data-en="Manual + labels + webshop copy" data-zh="说明书 + 标签 + 网店文案">Kézikönyv + címkék + webshop-szöveg</li>
+          <li data-hu="Teljes GPSR-dokumentáció-ellenőrzés" data-en="Full GPSR documentation check" data-zh="GPSR 文档全面核查">Teljes GPSR-dokumentáció-ellenőrzés</li>
+          <li data-hu="Glosszárium és fordítási memória" data-en="Glossary and translation memory" data-zh="术语表与翻译记忆库">Glosszárium és fordítási memória</li>
+          <li data-hu="Korlátlan revízió 30 napon belül" data-en="Unlimited revisions within 30 days" data-zh="30 天内不限次修改">Korlátlan revízió 30 napon belül</li>
+          <li data-hu="Elsőbbségi átadás" data-en="Priority delivery" data-zh="优先交付">Elsőbbségi átadás</li>
         </ul>
-        <a class="btn btn--ghost btn--block" href="#kapcsolat">Ajánlatot kérek</a>
+        <a class="btn btn--ghost btn--block" href="#kapcsolat" data-hu="Ajánlatot kérek" data-en="Request a quote" data-zh="索取报价">Ajánlatot kérek</a>
       </article>
     </div>
 
-    <p class="pricing__note reveal">
-      Az árak kínai jüanban (¥) értendők — 1 ¥ ≈ 0,1392 € árfolyamon
+    <p class="pricing__note reveal" data-hu="Az árak kínai jüanban (¥) értendők — 1 ¥ ≈ 0,1392 € árfolyamon (EKB, 2026-12-17). Minden csomag tartalmaz forrásnyelvi ellenőrzést és formázott átadást (Word vagy egyeztetett formátum). Áfamentes számlázás EU-s cégeknek." data-en="Prices are in Chinese yuan (¥) at 1 ¥ ≈ 0,1392 € (ECB rate, 2026-12-17). Every package includes a source-language check and formatted delivery (Word or an agreed format). VAT-exempt invoicing for EU companies." data-zh="价格以人民币（¥）计，按 1 ¥ ≈ 0,1392 € 汇率（欧洲央行，2026-12-17）。所有方案均包含源语校对与格式化交付（Word 或商定格式）。欧盟公司可免税开票。">Az árak kínai jüanban (¥) értendők — 1 ¥ ≈ 0,1392 € árfolyamon
       (EKB, 2026-12-17). Minden csomag tartalmaz forrásnyelvi ellenőrzést és
       formázott átadást (Word vagy egyeztetett formátum). Áfamentes számlázás EU-s cégeknek.
     </p>
@@ -365,10 +377,9 @@
   <div class="container split split--contact">
     <div class="split__text">
       <header class="section__head section__head--left reveal">
-        <p class="eyebrow"><span class="eyebrow__cn" lang="zh-Hans">联系</span> Kapcsolat</p>
-        <h2>Írja meg, mit kell lefordítani</h2>
-        <p class="section__lead">
-          Küldje el a terméket, a szöveget vagy akár csak a kérdést — 48 órán
+        <p class="eyebrow"><span class="eyebrow__cn" lang="zh-Hans">联系</span><span data-hu="Kapcsolat" data-en="Contact" data-zh="联系我们">Kapcsolat</span></p>
+        <h2 data-hu="Írja meg, mit kell lefordítani" data-en="Tell me what needs translating" data-zh="告诉我们需要翻译什么">Írja meg, mit kell lefordítani</h2>
+        <p class="section__lead" data-hu="Küldje el a terméket, a szöveget vagy akár csak a kérdést — 48 órán belül válaszolok, díjmentes becsléssel és határidővel." data-en="Send the product, the text or just a question — I reply within 48 hours with a free estimate and a deadline." data-zh="把产品、文本或问题发给我们——48 小时内回复，并附免费估价与交期。">Küldje el a terméket, a szöveget vagy akár csak a kérdést — 48 órán
           belül válaszolok, díjmentes becsléssel és határidővel.
         </p>
       </header>
@@ -381,11 +392,11 @@
           irimieadrian9@gmail.com
         </a>
         <ul class="contact__meta">
-          <li><strong>Kapcsolattartó:</strong> Irimie Adrian (Adrian Irimie)</li>
-          <li><strong>Székhely:</strong> Németország / EU · távmunka EU-szerte</li>
-          <li><strong>Előny:</strong> EU-székhely · anyanyelvi magyar · GPSR-szakértő</li>
-          <li><strong>Nyelvi irány:</strong> kínai (zh) → magyar (hu)</li>
-          <li><strong>Válaszidő:</strong> 48 órán belül</li>
+          <li><strong data-hu="Kapcsolattartó:" data-en="Contact person:" data-zh="联系人：">Kapcsolattartó:</strong> <span data-hu="Irimie Adrian (Adrian Irimie)" data-en="Irimie Adrian (Adrian Irimie)" data-zh="Irimie Adrian（Adrian Irimie）">Irimie Adrian (Adrian Irimie)</span></li>
+          <li><strong data-hu="Székhely:" data-en="Based in:" data-zh="所在地：">Székhely:</strong> <span data-hu="Németország / EU · távmunka EU-szerte" data-en="Germany / EU · remote work across the EU" data-zh="德国 / 欧盟 · 全欧盟远程协作">Németország / EU · távmunka EU-szerte</span></li>
+          <li><strong data-hu="Előny:" data-en="Advantage:" data-zh="优势：">Előny:</strong> <span data-hu="EU-székhely · anyanyelvi magyar · GPSR-szakértő" data-en="EU-based · native Hungarian · GPSR expert" data-zh="欧盟本地 · 匈牙利语母语 · GPSR 专家">EU-székhely · anyanyelvi magyar · GPSR-szakértő</span></li>
+          <li><strong data-hu="Nyelvi irány:" data-en="Language pair:" data-zh="语言方向：">Nyelvi irány:</strong> <span data-hu="kínai (zh) → magyar (hu)" data-en="Chinese (zh) → Hungarian (hu)" data-zh="中文 (zh) → 匈牙利语 (hu)">kínai (zh) → magyar (hu)</span></li>
+          <li><strong data-hu="Válaszidő:" data-en="Response time:" data-zh="回复时间：">Válaszidő:</strong> <span data-hu="48 órán belül" data-en="within 48 hours" data-zh="48 小时内">48 órán belül</span></li>
         </ul>
       </div>
     </div>
@@ -393,19 +404,19 @@
     <div class="split__aside reveal" style="--d:.18s">
       <form class="form" id="contactForm" action="mailto:irimieadrian9@gmail.com" method="post" enctype="text/plain" novalidate>
         <div class="form__row">
-          <label for="name">Név</label>
-          <input type="text" id="name" name="name" placeholder="Kovács Anna" autocomplete="name" required>
+          <label for="name" data-hu="Név" data-en="Name" data-zh="姓名">Név</label>
+          <input type="text" id="name" name="name" placeholder="Kovács Anna" data-hu-ph="Kovács Anna" data-en-ph="Anna Smith" data-zh-ph="张伟" autocomplete="name" required>
         </div>
         <div class="form__row">
           <label for="email">E-mail</label>
-          <input type="email" id="email" name="email" placeholder="anna@ceg.hu" autocomplete="email" required>
+          <input type="email" id="email" name="email" placeholder="anna@ceg.hu" data-hu-ph="anna@ceg.hu" data-en-ph="anna@company.com" data-zh-ph="name@company.com" autocomplete="email" required>
         </div>
         <div class="form__row">
-          <label for="message">Üzenet</label>
-          <textarea id="message" name="message" rows="5" placeholder="Milyen termékről van szó, milyen terjedelemben és határidővel?" required></textarea>
+          <label for="message" data-hu="Üzenet" data-en="Message" data-zh="留言">Üzenet</label>
+          <textarea id="message" name="message" rows="5" placeholder="Milyen termékről van szó, milyen terjedelemben és határidővel?" data-hu-ph="Milyen termékről van szó, milyen terjedelemben és határidővel?" data-en-ph="Which product, what volume and what deadline?" data-zh-ph="请说明产品类型、篇幅与交期要求？" required></textarea>
         </div>
-        <button class="btn btn--primary btn--block btn--lg" type="submit">Üzenet küldése</button>
-        <p class="form__note" id="formNote" role="status">Ez egy bemutató űrlap — a küldés nem aktiválja a levelezést. Közvetlenül: <a href="mailto:irimieadrian9@gmail.com">irimieadrian9@gmail.com</a></p>
+        <button class="btn btn--primary btn--block btn--lg" type="submit" data-hu="Üzenet küldése" data-en="Send message" data-zh="发送信息">Üzenet küldése</button>
+        <p class="form__note" id="formNote" role="status"><span data-hu="Ez egy bemutató űrlap — a küldés nem aktiválja a levelezést. Közvetlenül:" data-en="This is a demo form — sending does not trigger email. Direct contact:" data-zh="这是演示表单——提交不会发送邮件。请直接联系：">Ez egy bemutató űrlap — a küldés nem aktiválja a levelezést. Közvetlenül:</span> <a href="mailto:irimieadrian9@gmail.com">irimieadrian9@gmail.com</a></p>
       </form>
     </div>
   </div>
@@ -420,22 +431,22 @@
       <span class="brand__mark" aria-hidden="true">中</span>
       <div>
         <strong>Adrian Irimie</strong>
-        <p>Kínai → magyar fordítás · GPSR-megfelelés · Németország / EU</p>
+        <p data-hu="Kínai → magyar fordítás · GPSR-megfelelés · Németország / EU" data-en="Chinese → Hungarian translation · GPSR compliance · Germany / EU" data-zh="中文 → 匈牙利语翻译 · GPSR 合规 · 德国 / 欧盟">Kínai → magyar fordítás · GPSR-megfelelés · Németország / EU</p>
       </div>
     </div>
 
     <nav class="footer__links" aria-label="Lábléc menü">
-      <a href="#szolgaltatasok">Szolgáltatások</a>
-      <a href="#miert-en">Miért én</a>
-      <a href="#csomagok">Csomagok</a>
-      <a href="#kapcsolat">Kapcsolat</a>
+      <a href="#szolgaltatasok" data-hu="Szolgáltatások" data-en="Services" data-zh="服务">Szolgáltatások</a>
+      <a href="#miert-en" data-hu="Miért én" data-en="Why me" data-zh="为何选择我">Miért én</a>
+      <a href="#csomagok" data-hu="Csomagok" data-en="Packages" data-zh="服务方案">Csomagok</a>
+      <a href="#kapcsolat" data-hu="Kapcsolat" data-en="Contact" data-zh="联系我们">Kapcsolat</a>
     </nav>
 
     <p class="footer__thanks" aria-hidden="true">谢谢</p>
   </div>
   <div class="container footer__bottom">
-    <span>© <span id="year">2026</span> Adrian Irimie. Minden jog fenntartva.</span>
-    <span>Bemutató weboldal · Irimie Adrian · <a href="mailto:irimieadrian9@gmail.com">irimieadrian9@gmail.com</a> · Németország / EU</span>
+    <span>© <span id="year">2026</span> <span data-hu="Adrian Irimie. Minden jog fenntartva." data-en="Adrian Irimie. All rights reserved." data-zh="Adrian Irimie。保留所有权利。">Adrian Irimie. Minden jog fenntartva.</span></span>
+    <span><span data-hu="Bemutató weboldal" data-en="Demo website" data-zh="演示网站">Bemutató weboldal</span> · Irimie Adrian · <a href="mailto:irimieadrian9@gmail.com">irimieadrian9@gmail.com</a> · <span data-hu="Németország / EU" data-en="Germany / EU" data-zh="德国 / 欧盟">Németország / EU</span></span>
   </div>
 </footer>
 

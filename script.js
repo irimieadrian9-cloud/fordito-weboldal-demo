@@ -7,6 +7,89 @@
 
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* ---------- i18n strings (dynamic text that lives in JS) ---------- */
+  var LANGS = ['hu', 'en', 'zh'];
+  var LANG_KEY = 'adrianSiteLang';
+
+  var T = {
+    hu: {
+      docTitle: 'Adrian Irimie — Kínai → Magyar fordítás | GPSR-szakértő',
+      menuOpen: 'Menü megnyitása',
+      menuClose: 'Menü bezárása',
+      invalid: 'Kérem, töltse ki az összes mezőt helyesen.',
+      success: 'Köszönjük! Ez egy demó űrlap — az üzenet nincs elküldve. Élesben: irimieadrian9@gmail.com'
+    },
+    en: {
+      docTitle: 'Adrian Irimie — Chinese → Hungarian translation | GPSR expert',
+      menuOpen: 'Open menu',
+      menuClose: 'Close menu',
+      invalid: 'Please fill in every field correctly.',
+      success: 'Thank you! This is a demo form — the message was not sent. In production: irimieadrian9@gmail.com'
+    },
+    zh: {
+      docTitle: 'Adrian Irimie — 中文 → 匈牙利语翻译 | GPSR 专家',
+      menuOpen: '打开菜单',
+      menuClose: '关闭菜单',
+      invalid: '请正确填写所有字段。',
+      success: '谢谢！这是演示表单，消息未发送。正式联系：irimieadrian9@gmail.com'
+    }
+  };
+
+  var currentLang = 'hu';
+
+  function readStoredLang() {
+    var stored = null;
+    try { stored = localStorage.getItem(LANG_KEY); } catch (e) {}
+    return LANGS.indexOf(stored) > -1 ? stored : 'hu';
+  }
+
+  function applyLang(lang) {
+    if (LANGS.indexOf(lang) < 0) lang = 'hu';
+    currentLang = lang;
+
+    document.documentElement.lang = (lang === 'zh' ? 'zh-Hans' : lang);
+
+    // plain text nodes
+    var textEls = document.querySelectorAll('[data-hu]');
+    for (var i = 0; i < textEls.length; i++) {
+      var el = textEls[i];
+      var value = el.getAttribute('data-' + lang);
+      if (value === null) value = el.getAttribute('data-hu');
+      if (value !== null) el.textContent = value;
+    }
+
+    // input placeholders
+    var phEls = document.querySelectorAll('[data-hu-ph]');
+    for (var j = 0; j < phEls.length; j++) {
+      var field = phEls[j];
+      var ph = field.getAttribute('data-' + lang + '-ph');
+      if (ph === null) ph = field.getAttribute('data-hu-ph');
+      if (ph !== null) field.setAttribute('placeholder', ph);
+    }
+
+    // document title
+    if (T[lang] && T[lang].docTitle) document.title = T[lang].docTitle;
+
+    // switcher state
+    var btns = document.querySelectorAll('#langSwitch .langsw__btn');
+    for (var k = 0; k < btns.length; k++) {
+      var active = btns[k].getAttribute('data-lang') === lang;
+      btns[k].classList.toggle('is-active', active);
+      btns[k].setAttribute('aria-pressed', active ? 'true' : 'false');
+    }
+
+    // hamburger aria-label
+    var tg = document.getElementById('navToggle');
+    if (tg && T[lang]) tg.setAttribute('aria-label', T[lang].menuOpen);
+
+    // keep an already-shown form message in the new language
+    if (typeof noteMode !== 'undefined' && noteMode !== 'default' && note) {
+      note.textContent = T[lang][noteMode];
+    }
+
+    try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+  }
+
   /* ---------- 0. Demo banner (EN / ZH, dismissible) ---------- */
   var banner = document.getElementById('demoBanner');
   var bannerClose = document.getElementById('demoBannerClose');
@@ -184,6 +267,7 @@
   /* ---------- 4. Demo contact form ---------- */
   var form = document.getElementById('contactForm');
   var note = document.getElementById('formNote');
+  var noteMode = 'default';
 
   if (form) {
     form.addEventListener('submit', function (e) {
@@ -206,13 +290,15 @@
       });
 
       if (!valid) {
-        note.textContent = 'Kérem, töltse ki az összes mezőt helyesen.';
+        note.textContent = T[currentLang].invalid;
         note.classList.remove('is-success');
+        noteMode = 'invalid';
         return;
       }
 
-      note.textContent = 'Köszönjük! Ez egy demó űrlap — az üzenet nincs elküldve. Élesben: irimieadrian9@gmail.com';
+      note.textContent = T[currentLang].success;
       note.classList.add('is-success');
+      noteMode = 'success';
       form.reset();
     });
   }
@@ -220,4 +306,26 @@
   /* ---------- 5. Footer year ---------- */
   var year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
+
+  /* ---------- 6. Language switcher (HU / EN / ZH) ---------- */
+  var langSwitch = document.getElementById('langSwitch');
+
+  if (langSwitch) {
+    langSwitch.addEventListener('click', function (e) {
+      var btn = e.target.closest ? e.target.closest('.langsw__btn') : null;
+      if (!btn) return;
+      var lang = btn.getAttribute('data-lang');
+      if (!lang || lang === currentLang) return;
+      applyLang(lang);
+      // a fresh language deserves a fresh banner
+      try { sessionStorage.removeItem('demoBannerClosed'); } catch (err) {}
+      if (banner && banner.hidden) {
+        banner.hidden = false;
+        syncBanner();
+      }
+    });
+  }
+
+  // restore the visitor's saved language
+  applyLang(readStoredLang());
 })();
