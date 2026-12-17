@@ -10,10 +10,23 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<noscript><style>.reveal{opacity:1;translate:none}</style></noscript>
+<noscript><style>.reveal{opacity:1;translate:none}.demobanner{display:none}</style></noscript>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A1628'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23D4A853' font-family='serif'%3E中%3C/text%3E%3C/svg%3E">
 </head>
 <body id="top">
+
+<!-- ============ DEMO BANNER (EN / ZH) ============ -->
+<aside class="demobanner" id="demoBanner" role="note" aria-label="Demó értesítés / Demo notice">
+  <div class="container demobanner__inner">
+    <p class="demobanner__text">
+      <span lang="en">This is a live demo of what your Hungarian website could look like. Contact us for your own.</span>
+      <span lang="zh-Hans">这是您的匈牙利语网站的效果演示。联系我们获取您自己的网站。</span>
+    </p>
+    <button class="demobanner__close" id="demoBannerClose" type="button" aria-label="Értesítés bezárása / Close notice">
+      <span aria-hidden="true">&times;</span>
+    </button>
+  </div>
+</aside>
 
 <!-- ============ NAV ============ -->
 <header class="nav" id="nav">
@@ -279,7 +292,7 @@
       <h2>Átlátható árak,<br>meglepetések nélkül</h2>
       <p class="section__lead">
         Fix csomagárak a leggyakoribb projektekre. Nagyobb kézikönyvhöz vagy
-        teljes termékcsaládhoz egyedi ajánlatot adok — 800 €-tól.
+        teljes termékcsaládhoz egyedi ajánlatot adok — 5.750 ¥-tól (kb. 800 €).
       </p>
     </header>
 
@@ -289,7 +302,8 @@
           <h3>Alap</h3>
           <p class="price__for">Egy termék, rövid szöveg</p>
         </header>
-        <p class="price__amount"><span class="price__cur">€</span>278</p>
+        <p class="price__amount"><span class="price__cur">¥</span>2.000</p>
+        <p class="price__eur">≈ 278 €</p>
         <p class="price__unit">egyszeri díj · akár 1000 szó</p>
         <ul class="price__list">
           <li>1 termékoldal vagy címkeszöveg</li>
@@ -306,7 +320,8 @@
           <h3>Standard</h3>
           <p class="price__for">Kézikönyv-fejezet vagy több termék</p>
         </header>
-        <p class="price__amount"><span class="price__cur">€</span>418</p>
+        <p class="price__amount"><span class="price__cur">¥</span>3.000</p>
+        <p class="price__eur">≈ 418 €</p>
         <p class="price__unit">egyszeri díj · akár 3000 szó</p>
         <ul class="price__list">
           <li>Kézikönyv-fejezet vagy 3 termékoldal</li>
@@ -323,7 +338,8 @@
           <h3>Prémium</h3>
           <p class="price__for">Teljes termékcsalád, komplett csomag</p>
         </header>
-        <p class="price__amount"><span class="price__cur">€</span>557</p>
+        <p class="price__amount"><span class="price__cur">¥</span>4.000</p>
+        <p class="price__eur">≈ 557 €</p>
         <p class="price__unit">egyszeri díj · akár 5000 szó</p>
         <ul class="price__list">
           <li>Kézikönyv + címkék + webshop-szöveg</li>
@@ -337,8 +353,9 @@
     </div>
 
     <p class="pricing__note reveal">
-      Minden csomag tartalmaz forrásnyelvi ellenőrzést és formázott átadást
-      (Word vagy egyeztetett formátum). Áfamentes számlázás EU-s cégeknek.
+      Az árak kínai jüanban (¥) értendők — 1 ¥ ≈ 0,1392 € árfolyamon
+      (EKB, 2026-12-17). Minden csomag tartalmaz forrásnyelvi ellenőrzést és
+      formázott átadást (Word vagy egyeztetett formátum). Áfamentes számlázás EU-s cégeknek.
     </p>
   </div>
 </section>
@@ -357,14 +374,16 @@
       </header>
 
       <div class="contact__info reveal" style="--d:.1s">
-        <a class="contact__mail" href="mailto:adrian@example.com">
+        <a class="contact__mail" href="mailto:irimieadrian9@gmail.com">
           <span class="contact__mail-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg>
           </span>
-          adrian@example.com
+          irimieadrian9@gmail.com
         </a>
         <ul class="contact__meta">
-          <li><strong>Székhely:</strong> Németország · távmunka EU-szerte</li>
+          <li><strong>Kapcsolattartó:</strong> Irimie Adrian (Adrian Irimie)</li>
+          <li><strong>Székhely:</strong> Németország / EU · távmunka EU-szerte</li>
+          <li><strong>Előny:</strong> EU-székhely · anyanyelvi magyar · GPSR-szakértő</li>
           <li><strong>Nyelvi irány:</strong> kínai (zh) → magyar (hu)</li>
           <li><strong>Válaszidő:</strong> 48 órán belül</li>
         </ul>
@@ -372,7 +391,7 @@
     </div>
 
     <div class="split__aside reveal" style="--d:.18s">
-      <form class="form" id="contactForm" novalidate>
+      <form class="form" id="contactForm" action="mailto:irimieadrian9@gmail.com" method="post" enctype="text/plain" novalidate>
         <div class="form__row">
           <label for="name">Név</label>
           <input type="text" id="name" name="name" placeholder="Kovács Anna" autocomplete="name" required>
@@ -386,7 +405,7 @@
           <textarea id="message" name="message" rows="5" placeholder="Milyen termékről van szó, milyen terjedelemben és határidővel?" required></textarea>
         </div>
         <button class="btn btn--primary btn--block btn--lg" type="submit">Üzenet küldése</button>
-        <p class="form__note" id="formNote" role="status">Ez egy bemutató űrlap — a küldés nem aktiválja a levelezést.</p>
+        <p class="form__note" id="formNote" role="status">Ez egy bemutató űrlap — a küldés nem aktiválja a levelezést. Közvetlenül: <a href="mailto:irimieadrian9@gmail.com">irimieadrian9@gmail.com</a></p>
       </form>
     </div>
   </div>
@@ -401,7 +420,7 @@
       <span class="brand__mark" aria-hidden="true">中</span>
       <div>
         <strong>Adrian Irimie</strong>
-        <p>Kínai → magyar fordítás · GPSR-megfelelés</p>
+        <p>Kínai → magyar fordítás · GPSR-megfelelés · Németország / EU</p>
       </div>
     </div>
 
@@ -416,7 +435,7 @@
   </div>
   <div class="container footer__bottom">
     <span>© <span id="year">2026</span> Adrian Irimie. Minden jog fenntartva.</span>
-    <span>Bemutató weboldal · adrian@example.com</span>
+    <span>Bemutató weboldal · Irimie Adrian · <a href="mailto:irimieadrian9@gmail.com">irimieadrian9@gmail.com</a> · Németország / EU</span>
   </div>
 </footer>
 
