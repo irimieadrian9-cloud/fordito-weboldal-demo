@@ -9,12 +9,12 @@ akkor töltődik be, ha van kapcsolat, a rendszer betűtípusokra esik vissza).
 
 | Fájl | Méret (hozzávetőleg) | Szerep |
 |------|----------------------|--------|
-| `index.html` | ~18 KB | A teljes tartalom (magyar szöveg, dekoratív kínai karakterekkel) |
-| `style.css` | ~26 KB | Teljes design: navy + arany + kínai piros, reszponzív |
-| `script.js` | ~6 KB | Görgetés-reveal, mobil menü, hero porthatás, űrlap ellenőrzés |
+| `index.html` | ~35 KB | A teljes tartalom (magyar alapértelmezés + `data-hu`/`data-en`/`data-zh` fordítások) |
+| `style.css` | ~28 KB | Teljes design: navy + arany + kínai piros, reszponzív, nyelvváltó |
+| `script.js` | ~11 KB | Nyelvváltó, görgetés-reveal, mobil menü, hero porthatás, űrlap ellenőrzés |
 | `README.md` | — | Ez a fájl |
 
-**Összesen: ~51 KB** (a 100 KB-os limit alatt).
+**Összesen: ~74 KB** (a 100 KB-os limit alatt).
 
 ## Szekciók
 
@@ -33,6 +33,27 @@ akkor töltődik be, ha van kapcsolat, a rendszer betűtípusokra esik vissza).
 
 A tetején **demó-sáv** (angol + kínai szöveggel, bezárható) jelzi a
 látogatónak, hogy bemutatót lát.
+
+## Nyelvváltó (HU / EN / 中文)
+
+A navigációs sáv jobb oldalán három gomb: **🇭🇺 HU · 🇬🇧 EN · 🇨🇳 中文**
+(alapértelmezés: magyar).
+
+- Minden szöveges elem `data-hu`, `data-en` és `data-zh` attribumumot
+  hordoz (123 ilyen elem van: menü, hero, szolgáltatások, érvek,
+  csomagok, kapcsolat, lábléc, űrlapcímék és placeholder-ek).
+- A `script.js` `applyLang()` függvény felülírja a szöveget, a
+  `document.documentElement.lang` értékét (`hu` / `en` / `zh-Hans`), a
+  oldal `<title>`-jét és a gombok aktív állapotát.
+- A választás **`localStorage`-ba** kerül (`adrianSiteLang`), így a
+  következő látogatásnál megmarad.
+- A dinamikus szövegek (űrlap-üzenetek, menü `aria-label`) a `T`
+  objektumban vannak, szintén három nyelven.
+- **Az árak minden nyelven jüanban maradnak** (¥2.000 / ¥3.000 / ¥4.000),
+  az euró-átváltás kis szövegként ott marad alattuk.
+- **A demó-sáv változatlan** (mindig angol + kínai).
+- Kínai módban a dekoratív kínai eyebrow-jelvény (`服务` stb.) eltűnik,
+  hogy ne ismételje a fejlécet: `html[lang="zh-Hans"] .eyebrow__cn`.
 
 ## Futtatás helyben
 
@@ -77,6 +98,10 @@ Saját domainhez: Settings → Pages → **Custom domain** (pl.
 - **Demó-sáv:** `#demoBanner` blokk a `index.html` tetején; stílusa a
   `style.css` `.demobanner` szabályai, logikája a `script.js` 0. lépése
   (bezárás `sessionStorage`-ba íródik).
+- **Nyelvek:** az `index.html` `data-hu` / `data-en` / `data-zh`
+  attribútumai (szöveg) és `data-hu-ph` / `data-en-ph` / `data-zh-ph`
+  (placeholder); a JS-ben lévő stringek a `script.js` `T` objektumban.
+  Új nyelv hozzáadása: `LANGS` tömb + `T[nyelv]` + az attribútumok.
 - **Színek:** a `style.css` elején lévő `:root` változók
   (`--navy`, `--gold`, `--red`).
 - **Betűtípusok:** Google Fonts link a `index.html` `<head>`-jében;
