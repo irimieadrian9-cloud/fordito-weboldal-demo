@@ -15,23 +15,17 @@
     hu: {
       docTitle: 'Adrian Irimie — Kínai → Magyar fordítás | GPSR-szakértő',
       menuOpen: 'Menü megnyitása',
-      menuClose: 'Menü bezárása',
-      invalid: 'Kérem, töltse ki az összes mezőt helyesen.',
-      success: 'Köszönjük! Ez egy demó űrlap — az üzenet nincs elküldve. Élesben: irimieadrian9@gmail.com'
+      menuClose: 'Menü bezárása'
     },
     en: {
       docTitle: 'Adrian Irimie — Chinese → Hungarian translation | GPSR expert',
       menuOpen: 'Open menu',
-      menuClose: 'Close menu',
-      invalid: 'Please fill in every field correctly.',
-      success: 'Thank you! This is a demo form — the message was not sent. In production: irimieadrian9@gmail.com'
+      menuClose: 'Close menu'
     },
     zh: {
       docTitle: 'Adrian Irimie — 中文 → 匈牙利语翻译 | GPSR 专家',
       menuOpen: '打开菜单',
-      menuClose: '关闭菜单',
-      invalid: '请正确填写所有字段。',
-      success: '谢谢！这是演示表单，消息未发送。正式联系：irimieadrian9@gmail.com'
+      menuClose: '关闭菜单'
     }
   };
 
@@ -58,15 +52,6 @@
       if (value !== null) el.textContent = value;
     }
 
-    // input placeholders
-    var phEls = document.querySelectorAll('[data-hu-ph]');
-    for (var j = 0; j < phEls.length; j++) {
-      var field = phEls[j];
-      var ph = field.getAttribute('data-' + lang + '-ph');
-      if (ph === null) ph = field.getAttribute('data-hu-ph');
-      if (ph !== null) field.setAttribute('placeholder', ph);
-    }
-
     // document title
     if (T[lang] && T[lang].docTitle) document.title = T[lang].docTitle;
 
@@ -81,11 +66,6 @@
     // hamburger aria-label
     var tg = document.getElementById('navToggle');
     if (tg && T[lang]) tg.setAttribute('aria-label', T[lang].menuOpen);
-
-    // keep an already-shown form message in the new language
-    if (typeof noteMode !== 'undefined' && noteMode !== 'default' && note) {
-      note.textContent = T[lang][noteMode];
-    }
 
     try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
   }
@@ -264,50 +244,11 @@
     }
   }
 
-  /* ---------- 4. Demo contact form ---------- */
-  var form = document.getElementById('contactForm');
-  var note = document.getElementById('formNote');
-  var noteMode = 'default';
-
-  if (form) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-
-      var name = form.querySelector('#name');
-      var email = form.querySelector('#email');
-      var message = form.querySelector('#message');
-      var valid = true;
-
-      [name, email, message].forEach(function (field) {
-        var empty = !field.value.trim();
-        var badEmail = field === email && field.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value);
-        if (empty || badEmail) {
-          field.style.borderColor = 'rgba(196,30,58,.85)';
-          valid = false;
-        } else {
-          field.style.borderColor = '';
-        }
-      });
-
-      if (!valid) {
-        note.textContent = T[currentLang].invalid;
-        note.classList.remove('is-success');
-        noteMode = 'invalid';
-        return;
-      }
-
-      note.textContent = T[currentLang].success;
-      note.classList.add('is-success');
-      noteMode = 'success';
-      form.reset();
-    });
-  }
-
-  /* ---------- 5. Footer year ---------- */
+  /* ---------- 4. Footer year ---------- */
   var year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
 
-  /* ---------- 6. Language switcher (HU / EN / ZH) ---------- */
+  /* ---------- 5. Language switcher (HU / EN / ZH) ---------- */
   var langSwitch = document.getElementById('langSwitch');
 
   if (langSwitch) {

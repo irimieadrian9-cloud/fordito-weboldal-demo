@@ -419,8 +419,6 @@ html[lang="zh-Hans"] .checklist__cn{display:none}
    WHY ME
    ========================================================= */
 .split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,6vw,72px);align-items:start}
-.split--contact{align-items:center}
-.split--contact .split__aside{position:static}
 .points{display:flex;flex-direction:column;gap:6px;margin-top:8px}
 .point{
   display:flex;gap:20px;padding:22px 20px;border-radius:14px;
@@ -516,48 +514,6 @@ html[lang="zh-Hans"] .checklist__cn{display:none}
   max-width:720px;margin:34px auto 0;text-align:center;
   color:var(--muted-2);font-size:14px;
 }
-
-/* =========================================================
-   CONTACT
-   ========================================================= */
-.contact__info{display:flex;flex-direction:column;gap:22px;margin-top:6px}
-.contact__mail{
-  display:inline-flex;align-items:center;gap:14px;align-self:flex-start;
-  font-family:var(--font-display);font-size:clamp(17px,2.2vw,21px);font-weight:600;
-  padding:14px 22px 14px 16px;border-radius:14px;
-  border:1px solid var(--line-2);background:rgba(255,255,255,.04);
-  transition:border-color .3s,color .3s,transform .3s var(--ease);
-}
-.contact__mail:hover{border-color:rgba(212,168,83,.6);color:var(--gold-2);transform:translateY(-3px)}
-.contact__mail-icon{
-  display:grid;place-items:center;width:38px;height:38px;border-radius:10px;
-  color:var(--navy);background:linear-gradient(140deg,var(--gold-2),var(--gold));
-}
-.contact__mail-icon svg{width:20px;height:20px}
-.contact__meta{display:flex;flex-direction:column;gap:9px;font-size:14.6px;color:var(--muted)}
-.contact__meta strong{color:var(--ink);font-weight:600;margin-right:6px}
-
-.form{
-  background:linear-gradient(165deg,rgba(18,37,68,.92),rgba(10,22,40,.95));
-  border:1px solid var(--line-2);border-radius:22px;
-  padding:clamp(24px,3vw,34px);box-shadow:var(--shadow);
-  display:flex;flex-direction:column;gap:18px;
-}
-.form__row{display:flex;flex-direction:column;gap:8px}
-.form__row label{font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2)}
-.form__row input,.form__row textarea{
-  width:100%;padding:13px 15px;font-size:15.5px;
-  background:rgba(255,255,255,.04);border:1px solid var(--line);
-  border-radius:12px;transition:border-color .25s,background .25s,box-shadow .25s;
-  resize:vertical;
-}
-.form__row input::placeholder,.form__row textarea::placeholder{color:#5E7191}
-.form__row input:focus,.form__row textarea:focus{
-  outline:none;border-color:rgba(212,168,83,.7);
-  background:rgba(212,168,83,.06);box-shadow:0 0 0 4px rgba(212,168,83,.12);
-}
-.form__note{font-size:13px;color:var(--muted-2);text-align:center}
-.form__note.is-success{color:#7FD3A6}
 
 /* =========================================================
    FOOTER
