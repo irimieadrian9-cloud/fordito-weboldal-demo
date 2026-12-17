@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adrian Irimie — Kínai → Magyar fordítás | GPSR-szakértő</title>
+<meta name="description" content="Kínai gyártók termékeinek magyar nyelvű, GPSR (EU 2023/988) követelményeinek megfelelő fordítása: kézikönyvek, címkék, webshop-tartalmak.">
+<meta name="theme-color" content="#0A1628">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<noscript><style>.reveal{opacity:1;translate:none}</style></noscript>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A1628'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23D4A853' font-family='serif'%3E中%3C/text%3E%3C/svg%3E">
+</head>
+<body id="top">
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a class="brand" href="#top" aria-label="Adrian Irimie — főoldal">
+      <span class="brand__mark" aria-hidden="true">中</span>
+      <span class="brand__text">
+        Adrian Irimie
+        <small>Kínai → Magyar fordítás</small>
+      </span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Főmenü">
+      <a href="#szolgaltatasok">Szolgáltatások</a>
+      <a href="#miert-en">Miért én</a>
+      <a href="#csomagok">Csomagok</a>
+      <a href="#kapcsolat">Kapcsolat</a>
+      <a class="btn btn--primary btn--sm nav__cta" href="#kapcsolat">Ajánlatkérés</a>
+    </nav>
+
+    <button class="nav__toggle" id="navToggle" aria-label="Menü megnyitása" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero__bg" aria-hidden="true">
+    <span class="aurora aurora--1"></span>
+    <span class="aurora aurora--2"></span>
+    <span class="aurora aurora--3"></span>
+    <span class="hero__grid"></span>
+    <canvas id="particles"></canvas>
+    <span class="glyph glyph--1">中</span>
+    <span class="glyph glyph--2">文</span>
+    <span class="glyph glyph--3">译</span>
+    <span class="glyph glyph--4">安</span>
+  </div>
+
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <p class="badge reveal">
+        <span class="badge__dot"></span>
+        GPSR-szakértő · EU 2023/988
+      </p>
+
+      <h1 class="hero__title reveal" style="--d:.08s">
+        Kínai termék.<br>
+        <span class="grad">Magyar piac.</span>
+      </h1>
+
+      <p class="hero__lead reveal" style="--d:.16s">
+        Kínai gyártók termékeinek magyar nyelvű fordítása — a kézikönyvtől a címkén
+        át a webshopig. Minden szöveg a GPSR (EU 2023/988) követelményeire
+        felkészítve, anyanyelvi magyar pontossággal.
+      </p>
+
+      <div class="hero__cta reveal" style="--d:.24s">
+        <a class="btn btn--primary btn--lg" href="#kapcsolat">
+          Ingyenes árajánlat
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--ghost btn--lg" href="#csomagok">Csomagok megtekintése</a>
+      </div>
+
+      <dl class="hero__stats reveal" style="--d:.32s">
+        <div>
+          <dt>500+</dt>
+          <dd>lefordított oldal</dd>
+        </div>
+        <div>
+          <dt>48 óra</dt>
+          <dd>átlagos válaszidő</dd>
+        </div>
+        <div>
+          <dt>100%</dt>
+          <dd>anyanyelvi magyar</dd>
+        </div>
+      </dl>
+    </div>
+
+    <aside class="hero__panel reveal" style="--d:.4s" aria-hidden="true">
+      <div class="panel">
+        <div class="panel__head">
+          <span class="panel__dot"></span>
+          <span class="panel__dot"></span>
+          <span class="panel__dot"></span>
+          <span class="panel__file">hasznalati-utasitas_hu.md</span>
+        </div>
+        <div class="panel__body">
+          <p class="line line--src"><span class="tag">ZH</span> 请勿在潮湿环境中使用本产品</p>
+          <p class="line line--dst"><span class="tag tag--hu">HU</span> A terméket nedves környezetben ne használja.</p>
+          <p class="line line--src"><span class="tag">ZH</span> 额定电压：220–240V</p>
+          <p class="line line--dst"><span class="tag tag--hu">HU</span> Névleges feszültség: 220–240 V</p>
+          <p class="line line--src"><span class="tag">ZH</span> 警告：远离儿童</p>
+          <p class="line line--dst"><span class="tag tag--hu">HU</span> <mark>Figyelmeztetés:</mark> tartsa távol a gyermekektől!</p>
+        </div>
+        <div class="panel__foot">
+          <span class="pill pill--ok">GPSR ellenőrizve</span>
+          <span class="pill">2/3 tétel</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true">
+    <span></span>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>GPSR · 2023/988</span><i>中</i>
+    <span>Termékbiztonság</span><i>质</i>
+    <span>Kézikönyvek</span><i>书</i>
+    <span>Címkék &amp; figyelmeztetések</span><i>安</i>
+    <span>Webshop-tartalmak</span><i>网</i>
+    <span>Megfelelőségi nyilatkozat</span><i>证</i>
+    <span>GPSR · 2023/988</span><i>中</i>
+    <span>Termékbiztonság</span><i>质</i>
+    <span>Kézikönyvek</span><i>书</i>
+    <span>Címkék &amp; figyelmeztetések</span><i>安</i>
+    <span>Webshop-tartalmak</span><i>网</i>
+    <span>Megfelelőségi nyilatkozat</span><i>证</i>
+  </div>
+</div>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="szolgaltatasok">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="eyebrow"><span class="eyebrow__cn" lang="zh-Hans">服务</span> Szolgáltatások</p>
+      <h2>Amit a kínai gyártóból<br>magyar vásárlóhoz fordítok</h2>
+      <p class="section__lead">
+        Négy terület, ahol a fordítás minősége közvetlenül a termék
+        eladhatóságát és a jogi megfelelőségét befolyásolja.
+      </p>
+    </header>
+
+    <div class="grid grid--4">
+      <article class="card reveal" style="--d:.05s">
+        <span class="card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7M9 11h7"/></svg>
+        </span>
+        <h3>Kézikönyv-fordítás</h3>
+        <p>Használati, szerelési és karbantartási útmutatók. A műszaki terminológia végig következetes, a lépések sorrendje érthető.</p>
+        <span class="card__meta">Használati útmutató · Szerelés · Karbantartás</span>
+      </article>
+
+      <article class="card reveal" style="--d:.12s">
+        <span class="card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 12 22l-9-9V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.4"/></svg>
+        </span>
+        <h3>Termékleírás &amp; címke</h3>
+        <p>Csomagolásszövegek, címkék, biztonsági figyelmeztetések — ahol minden szó jogi súlyt hordoz, és nincs helye félreértésnek.</p>
+        <span class="card__meta">Címke · Csomagolás · Figyelmeztetés</span>
+      </article>
+
+      <article class="card reveal" style="--d:.19s">
+        <span class="card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-1.6 9.5a2 2 0 0 1-2 1.7H6.6a2 2 0 0 1-2-1.7L3 5z"/><path d="M3 5 2.2 2.5H.5"/><circle cx="8" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></svg>
+        </span>
+        <h3>Weboldal &amp; webshop</h3>
+        <p>Termékoldalak, kategóriaszövegek, meta leírások — SEO-barát, természetes magyar, a magyar vásárló nyelvén.</p>
+        <span class="card__meta">Termékoldal · Kategória · SEO</span>
+      </article>
+
+      <article class="card card--accent reveal" style="--d:.26s">
+        <span class="card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5.5v6c0 5 3.4 9.2 8 10.5 4.6-1.3 8-5.5 8-10.5v-6L12 2z"/><path d="m8.8 12 2.3 2.3 4.4-4.6"/></svg>
+        </span>
+        <h3>GPSR-dokumentáció</h3>
+        <p>Megfelelőségi nyilatkozatok, kötelező figyelmeztetések és használati utasítás követelmények az EU 2023/988 szerint.</p>
+        <span class="card__meta">EU 2023/988 · Megfelelőség</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY ME ============ -->
+<section class="section section--alt" id="miert-en">
+  <div class="container split">
+    <div class="split__text">
+      <header class="section__head section__head--left reveal">
+        <p class="eyebrow"><span class="eyebrow__cn" lang="zh-Hans">优势</span> Miért én</p>
+        <h2>Nem csak lefordítom.<br>Ellenőrzöm is.</h2>
+        <p class="section__lead">
+          A kínai gyártó és a magyar vásárló közötti félreértés nem nyelvi
+          kérdés — hanem visszaküldött termék, panasz, vagy hiányos
+          megfelelőség. Ezért dolgozom ellenőrzőlistával.
+        </p>
+      </header>
+
+      <ul class="points">
+        <li class="point reveal" style="--d:.05s">
+          <span class="point__num">01</span>
+          <div>
+            <h3>GPSR-szakértő</h3>
+            <p>Az EU 2023/988 rendeletet nem csak ismerem — a fordításba beépítem. A kötelező figyelmeztetések a helyükön lesznek.</p>
+          </div>
+        </li>
+        <li class="point reveal" style="--d:.12s">
+          <span class="point__num">02</span>
+          <div>
+            <h3>Anyanyelvi magyar</h3>
+            <p>Magyar olvasónak írt, természetes szöveg — nem szó szerinti, gépi szagú fordítás. Olyan, mintha magyar írta volna.</p>
+          </div>
+        </li>
+        <li class="point reveal" style="--d:.19s">
+          <span class="point__num">03</span>
+          <div>
+            <h3>Pontos számok, biztonság</h3>
+            <p>Méretek, terhelések, feszültségek, veszélyjelzések: minden érték külön ellenőrizve. Egy vessző sem csúszik arrébb.</p>
+          </div>
+        </li>
+        <li class="point reveal" style="--d:.26s">
+          <span class="point__num">04</span>
+          <div>
+            <h3>Gyors, kiszámítható átadás</h3>
+            <p>Egyeztetett határidő, részletes átadás. Kérdésre 48 órán belül válaszolok — felesleges várakozás nélkül.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <aside class="split__aside reveal" style="--d:.15s">
+      <div class="checklist">
+        <div class="checklist__head">
+          <span class="checklist__title">Ellenőrzőlista</span>
+          <span class="checklist__cn" lang="zh-Hans">检查清单</span>
+        </div>
+        <ul>
+          <li><span class="tick" aria-hidden="true">✓</span> Kötelező figyelmeztetések jelenléte</li>
+          <li><span class="tick" aria-hidden="true">✓</span> Helyes mértékegységek és értékek</li>
+          <li><span class="tick" aria-hidden="true">✓</span> Következetes terminológia (glosszárium)</li>
+          <li><span class="tick" aria-hidden="true">✓</span> Szám- és adatellenőrzés</li>
+          <li><span class="tick" aria-hidden="true">✓</span> Magyar helyesírás és írásjelezés</li>
+          <li><span class="tick tick--pending" aria-hidden="true">…</span> Ügyfél-visszajelzés beépítése</li>
+        </ul>
+        <div class="checklist__foot">
+          <span class="pill pill--ok">5/6 kész</span>
+          <span class="pill">Átadás előtt</span>
+        </div>
+      </div>
+
+      <blockquote class="quote">
+        <p>„A címke nem díszítés. Az a mondat, amit a vásárló elolvas, mielőtt megveszi — és az, amit keres, ha baj van.”</p>
+        <footer>— Adrian Irimie</footer>
+      </blockquote>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="section" id="csomagok">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="eyebrow"><span class="eyebrow__cn" lang="zh-Hans">方案</span> Csomagok</p>
+      <h2>Átlátható árak,<br>meglepetések nélkül</h2>
+      <p class="section__lead">
+        Fix csomagárak a leggyakoribb projektekre. Nagyobb kézikönyvhöz vagy
+        teljes termékcsaládhoz egyedi ajánlatot adok — 800 €-tól.
+      </p>
+    </header>
+
+    <div class="grid grid--3 pricing">
+      <article class="price reveal" style="--d:.05s">
+        <header>
+          <h3>Alap</h3>
+          <p class="price__for">Egy termék, rövid szöveg</p>
+        </header>
+        <p class="price__amount"><span class="price__cur">€</span>278</p>
+        <p class="price__unit">egyszeri díj · akár 1000 szó</p>
+        <ul class="price__list">
+          <li>1 termékoldal vagy címkeszöveg</li>
+          <li>Kötelező GPSR-figyelmeztetések</li>
+          <li>1 kör revízió</li>
+          <li>48 órás átadás</li>
+        </ul>
+        <a class="btn btn--ghost btn--block" href="#kapcsolat">Ajánlatot kérek</a>
+      </article>
+
+      <article class="price price--featured reveal" style="--d:.12s">
+        <span class="price__badge">Legnépszerűbb</span>
+        <header>
+          <h3>Standard</h3>
+          <p class="price__for">Kézikönyv-fejezet vagy több termék</p>
+        </header>
+        <p class="price__amount"><span class="price__cur">€</span>418</p>
+        <p class="price__unit">egyszeri díj · akár 3000 szó</p>
+        <ul class="price__list">
+          <li>Kézikönyv-fejezet vagy 3 termékoldal</li>
+          <li>GPSR-megfelelőség teljes ellenőrzése</li>
+          <li>Saját glosszárium a projekthez</li>
+          <li>2 kör revízió</li>
+          <li>5 munkanapos átadás</li>
+        </ul>
+        <a class="btn btn--primary btn--block" href="#kapcsolat">Ajánlatot kérek</a>
+      </article>
+
+      <article class="price reveal" style="--d:.19s">
+        <header>
+          <h3>Prémium</h3>
+          <p class="price__for">Teljes termékcsalád, komplett csomag</p>
+        </header>
+        <p class="price__amount"><span class="price__cur">€</span>557</p>
+        <p class="price__unit">egyszeri díj · akár 5000 szó</p>
+        <ul class="price__list">
+          <li>Kézikönyv + címkék + webshop-szöveg</li>
+          <li>Teljes GPSR-dokumentáció-ellenőrzés</li>
+          <li>Glosszárium és fordítási memória</li>
+          <li>Korlátlan revízió 30 napon belül</li>
+          <li>Elsőbbségi átadás</li>
+        </ul>
+        <a class="btn btn--ghost btn--block" href="#kapcsolat">Ajánlatot kérek</a>
+      </article>
+    </div>
+
+    <p class="pricing__note reveal">
+      Minden csomag tartalmaz forrásnyelvi ellenőrzést és formázott átadást
+      (Word vagy egyeztetett formátum). Áfamentes számlázás EU-s cégeknek.
+    </p>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section section--alt" id="kapcsolat">
+  <div class="container split split--contact">
+    <div class="split__text">
+      <header class="section__head section__head--left reveal">
+        <p class="eyebrow"><span class="eyebrow__cn" lang="zh-Hans">联系</span> Kapcsolat</p>
+        <h2>Írja meg, mit kell lefordítani</h2>
+        <p class="section__lead">
+          Küldje el a terméket, a szöveget vagy akár csak a kérdést — 48 órán
+          belül válaszolok, díjmentes becsléssel és határidővel.
+        </p>
+      </header>
+
+      <div class="contact__info reveal" style="--d:.1s">
+        <a class="contact__mail" href="mailto:adrian@example.com">
+          <span class="contact__mail-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg>
+          </span>
+          adrian@example.com
+        </a>
+        <ul class="contact__meta">
+          <li><strong>Székhely:</strong> Németország · távmunka EU-szerte</li>
+          <li><strong>Nyelvi irány:</strong> kínai (zh) → magyar (hu)</li>
+          <li><strong>Válaszidő:</strong> 48 órán belül</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="split__aside reveal" style="--d:.18s">
+      <form class="form" id="contactForm" novalidate>
+        <div class="form__row">
+          <label for="name">Név</label>
+          <input type="text" id="name" name="name" placeholder="Kovács Anna" autocomplete="name" required>
+        </div>
+        <div class="form__row">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="anna@ceg.hu" autocomplete="email" required>
+        </div>
+        <div class="form__row">
+          <label for="message">Üzenet</label>
+          <textarea id="message" name="message" rows="5" placeholder="Milyen termékről van szó, milyen terjedelemben és határidővel?" required></textarea>
+        </div>
+        <button class="btn btn--primary btn--block btn--lg" type="submit">Üzenet küldése</button>
+        <p class="form__note" id="formNote" role="status">Ez egy bemutató űrlap — a küldés nem aktiválja a levelezést.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <span class="brand__mark" aria-hidden="true">中</span>
+      <div>
+        <strong>Adrian Irimie</strong>
+        <p>Kínai → magyar fordítás · GPSR-megfelelés</p>
+      </div>
+    </div>
+
+    <nav class="footer__links" aria-label="Lábléc menü">
+      <a href="#szolgaltatasok">Szolgáltatások</a>
+      <a href="#miert-en">Miért én</a>
+      <a href="#csomagok">Csomagok</a>
+      <a href="#kapcsolat">Kapcsolat</a>
+    </nav>
+
+    <p class="footer__thanks" aria-hidden="true">谢谢</p>
+  </div>
+  <div class="container footer__bottom">
+    <span>© <span id="year">2026</span> Adrian Irimie. Minden jog fenntartva.</span>
+    <span>Bemutató weboldal · adrian@example.com</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
